@@ -1,0 +1,5 @@
+{
+  "name": "cotinha",
+  "owner": { "name": "Elitoow" },
+  "plugins": [{ "name": "cotinha", "source": "./", "description": "Tiny quota bars above the Claude Code prompt" }]
+}

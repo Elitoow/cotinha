@@ -1,0 +1,23 @@
+{
+  "name": "cotinha",
+  "version": "0.1.0",
+  "description": "Tiny quota bars above the Claude Code prompt: Claude, Antigravity (Gemini and Claude/GPT) and any other source you plug in",
+  "author": { "name": "Elitoow" },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "idioma": {
+      "type": "string",
+      "title": "Language",
+      "description": "auto follows Claude Code's language setting, then the system locale",
+      "options": ["auto", "en", "pt", "es"],
+      "default": "auto"
+    },
+    "extra": {
+      "type": "string",
+      "title": "Extra quota command",
+      "description": "Command that prints one line per bar: name<TAB>window<TAB>remaining%<TAB>#color (color optional)",
+      "default": ""
+    }
+  }
+}

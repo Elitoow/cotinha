@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect width="760" height="190" rx="12" fill="#1f1e1d"/>
+  <g font-weight="700">
+    <text x="24" y="34" fill="#d97757">Claude</text>
+    <text x="272" y="34" fill="#4285f4">Gemini</text>
+    <text x="520" y="34" fill="#10a37f">Claude/GPT (agy)</text>
+  </g>
+  <g fill="#a8a29e">
+    <text x="24" y="64">5h</text><text x="24" y="90">week</text>
+    <text x="272" y="64">5h</text><text x="272" y="90">week</text>
+    <text x="520" y="64">5h</text><text x="520" y="90">week</text>
+    <text x="196" y="64">70%</text><text x="196" y="90">90%</text>
+    <text x="444" y="64">45%</text><text x="444" y="90">82%</text>
+    <text x="692" y="64" fill="#f87171">12%</text><text x="692" y="90">100%</text>
+  </g>
+  <g fill="#3f3d3a">
+    <rect x="76" y="56" width="108" height="6" rx="3"/><rect x="76" y="82" width="108" height="6" rx="3"/>
+    <rect x="324" y="56" width="108" height="6" rx="3"/><rect x="324" y="82" width="108" height="6" rx="3"/>
+    <rect x="572" y="56" width="108" height="6" rx="3"/><rect x="572" y="82" width="108" height="6" rx="3"/>
+  </g>
+  <g fill="#d97757"><rect x="76" y="56" width="76" height="6" rx="3"/><rect x="76" y="82" width="97" height="6" rx="3"/></g>
+  <g fill="#4285f4"><rect x="324" y="56" width="49" height="6" rx="3"/><rect x="324" y="82" width="89" height="6" rx="3"/></g>
+  <g fill="#10a37f"><rect x="572" y="56" width="13" height="6" rx="3"/><rect x="572" y="82" width="108" height="6" rx="3"/></g>
+  <rect x="24" y="118" width="712" height="48" rx="10" fill="#2b2a28" stroke="#3f3d3a"/>
+  <text x="42" y="147" fill="#78716c">Reply…</text>
+</svg>
