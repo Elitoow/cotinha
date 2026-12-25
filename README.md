@@ -25,7 +25,18 @@ Terminal:
 
 Desktop app: **+** next to the prompt box → **Plugins** → **Add marketplace** → `Elitoow/cotinha` → **Add plugin**.
 
-This is a Claude Code mod (a plugin with a hooks module): it runs code on your machine. It only runs `agy usage` and the command you configure.
+This is a Claude Code mod (a plugin with a hooks module): it runs code on your machine.
+
+## What it runs, reads and sends
+
+**Programs it starts**, on session start and every 5 minutes:
+
+- `agy usage`, to read your Antigravity quota. It tries `agy` on PATH, then `%LOCALAPPDATA%\agy\bin\agy.exe`, then `~/.local/bin/agy`. If none exists, nothing else happens.
+- The command in the `extra` setting, only if you set one. It is empty by default.
+
+**Local data it reads:** the environment variables `LOCALAPPDATA`, `HOME` (to find `agy`) and `LANG` (language); Claude Code's `language` setting; the rate-limit figures Claude Code reports for your session.
+
+**What it sends out:** the mod itself makes no network requests and sends nothing anywhere. `agy usage` is Google's program and contacts Google with your own `agy` login to fetch your quota. Your `extra` command does whatever that command does.
 
 ## Settings
 
